@@ -15,11 +15,11 @@ I enjoy creating projects, testing ideas, and turning concepts into real solutio
 ## 🌐 Where to find me
 
 <p align="left">
-  <a href="https://github.com/SEUUSUARIO">
+  <a href="https://github.com/YUNGWICTOR">
     <img src="https://img.shields.io/badge/GitHub-YUNGWICTOR-181717?style=for-the-badge&logo=github" />
   </a>
 
-  <a href="https://instagram.com/SEUUSUARIO">
+  <a href="https://instagram.com/WICTORDEV">
     <img src="https://img.shields.io/badge/Instagram-@WICTORDEV-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 
